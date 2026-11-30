@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/adiabatic-pairing-barriers; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24384373>
+
 # Finite replay and proof notes for Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model
 Research record: [Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model](https://supermatics.io/research/adiabatic-pairing-barriers).
 
