@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md was edited after release and is excluded from this check.
+README.md and CITATION.cff were edited after release and are excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24384373>
 
@@ -33,7 +33,7 @@ The manuscript source is `paper/main.tex`; its admitted bibliography is unchange
 ```sh
 python -m pip install numpy==2.5.5 scipy==1.18.1 mpmath==1.4.1 python-flint==0.9.0
 python -B replay/run_all.py
-grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
 (cd paper && tectonic --keep-logs main.tex)
 ```
 
