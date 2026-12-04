@@ -1,16 +1,18 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/adiabatic-pairing-barriers; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+README.md was edited after release and is excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24384373>
 
 # Finite replay and proof notes for Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model
-Research record: [Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model](https://supermatics.io/research/adiabatic-pairing-barriers).
+Research record: [Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model](https://doi.org/10.5281/zenodo.24384373).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197).
 
 Paper DOI: [10.5281/zenodo.24384373](https://doi.org/10.5281/zenodo.24384373). Supplement DOI: [10.5281/zenodo.24384385](https://doi.org/10.5281/zenodo.24384385).  
-Source repository: https://github.com/SuperMatics-Inc/adiabatic-pairing-barriers
+Source repository: https://github.com/davrens101/adiabatic-pairing-barriers
 
 ## Scope and evidence
 
@@ -31,7 +33,7 @@ The manuscript source is `paper/main.tex`; its admitted bibliography is unchange
 ```sh
 python -m pip install numpy==2.5.5 scipy==1.18.1 mpmath==1.4.1 python-flint==0.9.0
 python -B replay/run_all.py
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
 (cd paper && tectonic --keep-logs main.tex)
 ```
 
