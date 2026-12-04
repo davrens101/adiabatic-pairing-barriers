@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24384373>
-
 # Finite replay and proof notes for Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model
+
+Find the proof notes and finite checks for where determinant-zero and other slow-phonon bound methods stop working.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `python -B replay/run_all.py`.
+
 Research record: [Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model](https://doi.org/10.5281/zenodo.24384373).
 
 Davis Rens  
@@ -40,3 +41,7 @@ grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MAN
 ## Licenses and provenance
 
 The manuscript text in `paper/` is distributed under CC-BY-4.0 through its paper record. The replay code and documentation use Apache-2.0. AI agents generated the proofs, replay code, and manuscript drafts under D. Rens' direction. Separate AI agents carried out the independent review. This preprint has not been peer reviewed.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
